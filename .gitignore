@@ -1,0 +1,8 @@
+*.gguf
+*.bin
+*.bak
+*.log
+__pycache__/
+converted/
+source/
+.env
