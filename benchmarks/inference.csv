@@ -1,0 +1,5 @@
+prompt_tokens,cached_tokens,fresh_tokens,completion_tokens,prefill_tps,decode_tps,elapsed_s
+8221,0,8221,55,800,94.7,10.9
+32797,0,32797,227,1097.5,81.3,32.51
+65563,21862,43701,158,1160,100.1,39.17
+130027,50994,79033,14,1194.4,72.1,66.51
