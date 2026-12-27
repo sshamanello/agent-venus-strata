@@ -1,0 +1,6 @@
+model,task,reward,exception,input_tokens,cache_tokens,output_tokens,agent_seconds,trial_seconds
+Venus,cancel-async-tasks,1,,218255,207086,2070,134.03,208.59
+Venus,multi-source-data-merger,1,,83741,71379,3366,120.59,194.47
+Venus,log-summary-date-ranges,0,,88386,71533,1164,69.38,103.39
+Qwen4,cancel-async-tasks,1,AgentTimeoutError,1744165,1717018,12247,,
+Qwen4,fix-git-local,1,,97123,88048,1359,,
